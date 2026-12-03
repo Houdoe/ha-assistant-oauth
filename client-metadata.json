@@ -1,0 +1,16 @@
+{
+  "client_id": "https://houdoe.github.io/ha-assistant-oauth/client-metadata.json",
+  "client_name": "HA Assistant Windows",
+  "client_uri": "https://houdoe.github.io/ha-assistant-oauth/",
+  "redirect_uris": [
+    "https://houdoe.github.io/ha-assistant-oauth/"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
