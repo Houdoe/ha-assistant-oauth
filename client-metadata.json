@@ -3,7 +3,7 @@
   "client_name": "HA Assistant Windows",
   "client_uri": "https://houdoe.github.io/ha-assistant-oauth/",
   "redirect_uris": [
-    "https://houdoe.github.io/ha-assistant-oauth/"
+    "http://localhost:3030/callback"
   ],
   "grant_types": [
     "authorization_code",
